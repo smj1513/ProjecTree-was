@@ -1,11 +1,13 @@
 HELP.md
 .gradle
+.gemini
 build/
+../.idea
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/
 /src/main/resources/application.yml
-
+/src/main/resources/application-prod.yml
 ### STS ###
 .apt_generated
 .classpath
@@ -20,6 +22,7 @@ bin/
 
 ### IntelliJ IDEA ###
 .idea
+../.idea
 *.iws
 *.iml
 *.ipr
